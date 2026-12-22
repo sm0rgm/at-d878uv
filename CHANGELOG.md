@@ -21,7 +21,7 @@
         * \+ Stockholm 4 US 434.95 MHz FM
         * \- Botkyrka 2 U 434.87500 MHz 
         * \- Haninge 1 VS 145.60000 MHz 
-        * \- Johanneshov U 434.92500 MHz 
+        * \- Johanneshov U ändrat till Soder U 434.92500 MHz 
         * \- Kopparmora UL 434.48750 MHz 
         * \- Sandhamn UL 434.37500 MHz 
         * \- Tyreso U+ 434.51250 MHz 
