@@ -1,6 +1,10 @@
 
 # Changelog
 
+## 2026-12-22 (SM0RGM)
+
+Lade till kanal 4000 i Simplex-zonen med kanalnamn som indikerar kodpluggens releasedatum. På så sätt kan man lätt kontrollera direkt ifrån radion vilken version av kodplugg man har installerad. Tack till SA0BUX/Lars för förslaget!
+
 ## 2026-09-27 (SM0RGM)
 
 Lade till saknade CSV-filer för CPS 4.0. Bland annat Optional Settings.
