@@ -3,7 +3,89 @@
 
 ## 2026-12-22 (SM0RGM)
 
-Lade till kanal 4000 i Simplex-zonen med kanalnamn som indikerar kodpluggens releasedatum. På så sätt kan man lätt kontrollera direkt ifrån radion vilken version av kodplugg man har installerad. Tack till SA0BUX/Lars för förslaget!
+* Uppdaterad mot SK6BA/SSA repeaterdatabas 2026-12-22 04:08:55
+* DigitalContacList.CSV tvättad från skandinaviska tecken
+* Ändrade kanaler per zon:
+    * LA
+        * Arendal V ändrad till Arendal 1 V
+        * \+ Valer VE 145.6625 MHz FM
+        * \- Moss VE 145.66250 MHz 
+    * OZ
+        * \+ Helsingor 3 V 145.75 MHz FM
+        * \- Helsingor 1 V 145.61250 MHz 
+        * \- Helsingor 2 U 434.63750 MHz 
+    * SM0
+        * \+ Haninge 6 V 145.6875 MHz FM
+        * \+ Sodertalje 6 U 434.925 MHz DMR
+        * \+ Nynashamn VS 145.7875 MHz FM
+        * \+ Stockholm 4 US 434.95 MHz FM
+        * \- Botkyrka 2 U 434.87500 MHz 
+        * \- Haninge 1 VS 145.60000 MHz 
+        * \- Johanneshov U 434.92500 MHz 
+        * \- Kopparmora UL 434.48750 MHz 
+        * \- Sandhamn UL 434.37500 MHz 
+        * \- Tyreso U+ 434.51250 MHz 
+        * \- 145.500 145.50000 MHz 
+    * SM2
+        * Pitea 1 V ändrad till Pitea 1 VS
+        * Pitea 2 U ändrad till Pitea 2 US
+        * \+ Kiruna 4 VLS 145.2875 MHz FM
+    * SM3
+        * \+ Arendal 2 V 145.725 MHz FM
+        * \+ Forsa 4 VS 145.675 MHz FM
+        * \+ Vemdalen V 145.625 MHz FM
+        * \+ Sundsvall 2 U 434.8 MHz DMR / D-Star
+        * \+ Alfta VS 145.725 MHz FM
+        * \- Solleftea 2 U 434.92500 MHz 
+        * \- Soderhamn 4 U 434.75000 MHz 
+        * \- Arsunda U 434.65000 MHz 
+    * SM4
+        * Lindesberg 1 V ändrad till Lindesberg 1 VS
+        * \+ Arvika 2 U 434.975 MHz DMR
+        * \+ Ludvika 4 V 145.575 MHz FM / DMR
+        * Eksharad UHI ändrad till Eksharad 1 UHI
+        * \+ Eksharad 2 VS 145.7625 MHz FM
+        * \- Ludvika 3 V 145.66250 MHz 
+        * \- Malung VH 144.83750 MHz 
+        * \- Torsby 1 VL 145.28750 MHz 
+    * SM5
+        * \+ Uppsala 10 U 434.75 MHz FM
+        * \+ Linkoping 7 V 145.625 MHz FM
+        * Linkoping 6 US ändrad till Linkoping 6 U
+        * \+ Norrkopin 8 VLSE 145.2375 MHz FM
+        * \- Finspang 1 U 434.92500 MHz 
+        * \- Jarlasa 2 V 145.57500 MHz 
+        * \- Linkoping 3 VS 145.78750 MHz 
+        * \- Nykoping 2 U 434.63750 MHz 
+        * \- Uppsala 3 UH 434.37500 MHz 
+        * \- Stallarholmen US 434.95000 MHz 
+    * SM6
+        * \+ Guldheden 7 US 434.65 MHz FM
+        * \+ Falkoping V 145.725 MHz FM
+        * Falkoping V ändrad till Falkoping 1 V
+        * \+ Falkoping 2 U 434.725 MHz FM
+    * SM6 Gbg
+        * \- Angered U 434.92500 MHz 
+    * SM6 Nord
+        * \- Dingle U 434.88750 MHz 
+        * \- Ulricehamn 1 V 145.67500 MHz 
+        * \- Ulricehamn 2 U 434.67500 MHz 
+        * \- Vedum VS 145.78750 MHz 
+    * SM6 Syd
+        * \- Orby 3 VLS 144.85000 MHz 
+    * SM7
+        * \+ Vaxjo 5 VLSE 145.2875 MHz FM
+    * SM7 Ovriga
+        * \- Farjestaden VLSE 145.23750 MHz 
+        * \- Vaxjo 4 VLA 145.23750 MHz 
+    * SM7 Skane
+        * \- Tomelilla U 434.63750 MHz 
+
+codeplugadmin 1.1 (2025-07-26)
+
+## 2026-12-22 (SM0RGM)
+
+Lagt till kanal 4000 i Simplex-zonen med kanalnamn som indikerar kodpluggens releasedatum. På så sätt kan man lätt kontrollera direkt ifrån radion vilken version av kodplugg man har installerad. Tack till SA0BUX/Lars för förslaget!
 
 ## 2026-09-27 (SM0RGM)
 
