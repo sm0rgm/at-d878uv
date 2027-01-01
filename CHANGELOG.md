@@ -1,7 +1,7 @@
 
 # Changelog
 
-## 2026-12-22 (SM0RGM)
+## 2027-01-01 (SM0RGM)
 
 * Uppdaterad mot SK6BA/SSA repeaterdatabas 2026-12-22 04:08:55
 * DigitalContacList.CSV tvättad från skandinaviska tecken
@@ -14,18 +14,18 @@
         * \+ Helsingor 3 V 145.75 MHz FM
         * \- Helsingor 1 V 145.61250 MHz 
         * \- Helsingor 2 U 434.63750 MHz 
+    * Simplex
+        * \+ 145.5000 MHz FM
     * SM0
         * \+ Haninge 6 V 145.6875 MHz FM
-        * \+ Sodertalje 6 U 434.925 MHz DMR
         * \+ Nynashamn VS 145.7875 MHz FM
         * \+ Stockholm 4 US 434.95 MHz FM
         * \- Botkyrka 2 U 434.87500 MHz 
         * \- Haninge 1 VS 145.60000 MHz 
-        * \- Johanneshov U ändrat till Soder U 434.92500 MHz 
+        * Johanneshov U ändrad till Soder U 434.92500 MHz 
         * \- Kopparmora UL 434.48750 MHz 
         * \- Sandhamn UL 434.37500 MHz 
         * \- Tyreso U+ 434.51250 MHz 
-        * \- 145.500 145.50000 MHz 
     * SM2
         * Pitea 1 V ändrad till Pitea 1 VS
         * Pitea 2 U ändrad till Pitea 2 US
